@@ -1,9 +1,9 @@
 {
   "channel": "nexumons-academy",
   "engineVersion": "1.0.0",
-  "appVersion": "1.0.47",
-  "appUrl": "https://github.com/Snlex/nexumons-launcher/releases/download/nexumons-academy-app-1.0.47/Nexumons-Academy-app-1.0.47.zip",
-  "appSha256": "85f0ac8a78fe7efd93541caf331c860dca3ec0b6259e83bc1f526fae2c9dda3b",
+  "appVersion": "1.0.48",
+  "appUrl": "https://github.com/Snlex/nexumons-launcher/releases/download/nexumons-academy-app-1.0.48/Nexumons-Academy-app-1.0.48.zip",
+  "appSha256": "6acc53365f5c7756bc3290492f39496fbbdbdce42d56c9ab7a238f2236f824d7",
   "minecraft": "1.21.1",
   "fabric": "0.18.1",
   "java": 21,
