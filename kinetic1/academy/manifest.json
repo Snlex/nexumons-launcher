@@ -1,14 +1,14 @@
 {
   "channel": "nexumons-academy",
   "engineVersion": "1.0.0",
-  "appVersion": "1.0.60",
-  "appUrl": "https://github.com/Snlex/nexumons-launcher/releases/download/nexumons-academy-app-1.0.60/Nexumons-Academy-app-1.0.60.zip",
-  "appSha256": "5f0120a63a5f692f3f821a3b9e4a6e004afbfa772488a59974fd69e3a7cccc9d",
+  "appVersion": "1.0.61",
+  "appUrl": "https://github.com/Snlex/nexumons-launcher/releases/download/nexumons-academy-app-1.0.61/Nexumons-Academy-app-1.0.61.zip",
+  "appSha256": "ffa8ec780da442ec64b3874ce825e12389dba995e3e2c1755ca17cce3fde7534",
   "minecraft": "1.21.1",
   "fabric": "0.18.1",
   "java": 21,
   "serverAddress": "213.133.98.220:25586",
-  "packVersion": "2.7.0-nexumons-java21-r60",
+  "packVersion": "2.7.0-nexumons-java21-r61",
   "downloads": {
     "windows": "https://github.com/Snlex/nexumons-launcher/releases/download/nexumons-academy-launcher-1.0.17/Nexumons-Academy-1.0.17-win-x64-setup.exe",
     "windowsPortable": "https://github.com/Snlex/nexumons-launcher/releases/download/nexumons-academy-launcher-1.0.17/Nexumons-Academy-1.0.17-win-x64-portable.exe",
